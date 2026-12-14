@@ -15,5 +15,5 @@ Colors:
 ## Special Thanks
 [Psionisus](https://github.com/pkolb-dev) for their for their work on the mod and APworld<br/>
 [StripesOO7](https://github.com/stripesoo7) for their poptracker builder script<br/>
-[VGCartography]](https://www.reddit.com/user/max-zilla/) on reddit for their wonderful maps<br/>
+[VGCartography](https://www.reddit.com/user/max-zilla/) on reddit for their wonderful maps<br/>
 Monoxide and the entire Severed Chains team for all of the amazing work they have done bringing this game back to life<br/>
