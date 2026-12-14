@@ -1,0 +1,310 @@
+[
+    {
+        "name": "Snowfield",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "prisonkey, axefromtheshack, lifewater, waterbottle, dart, magicoil, redstone, bluestone, yellowstone, passforvalley, keytoship, boatlicense"
+        ],
+        "children": [
+            {
+                "name": "Chest in First Screen",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 1360,
+                        "y": 414,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest in Path To Slide (W)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 663,
+                        "y": 747,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest in Path To Slide (E)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 944,
+                        "y": 660,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest down Ice Slide (E)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 831,
+                        "y": 873,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest down Ice Slide (W)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 738,
+                        "y": 874,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest by Entrance Archway",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 214,
+                        "y": 1187,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest in Save Room (W)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 192,
+                        "y": 804,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest in Save Room (E)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 404,
+                        "y": 784,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest after Polter Fight (W)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 81,
+                        "y": 499,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest after Polter Fight (E)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 202,
+                        "y": 495,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Polter",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Snowfield",
+                        "x": 287,
+                        "y": 461,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            }
+        ]
+    }
+]

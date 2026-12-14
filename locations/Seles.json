@@ -1,0 +1,67 @@
+[
+    {
+        "name": "Seles",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            " "
+        ],
+        "children": [
+            {
+                "name": "Chest by Fence",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Seles",
+                        "x": 1321,
+                        "y": 825,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Commander",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Seles",
+                        "x": 866,
+                        "y": 910,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            }
+        ]
+    }
+]

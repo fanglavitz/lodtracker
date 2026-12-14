@@ -1,0 +1,175 @@
+[
+    {
+        "name": "Hoax",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "prisonkey, axefromtheshack"
+        ],
+        "children": [
+            {
+                "name": "Chest in Inn",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Hoax",
+                        "x": 941,
+                        "y": 195,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest in SW Room",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Hoax",
+                        "x": 970,
+                        "y": 867,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Sandora Elite",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Hoax",
+                        "x": 999,
+                        "y": 1205,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Kongol 1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Hoax",
+                        "x": 1294,
+                        "y": 1205,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Red Dragoon Spirit",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Hoax",
+                        "x": 1405,
+                        "y": 1102,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Dark Dragoon Spirit",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Hoax",
+                        "x": 1405,
+                        "y": 1143,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            }
+        ]
+    }
+]

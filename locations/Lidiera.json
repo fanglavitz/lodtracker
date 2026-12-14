@@ -1,0 +1,94 @@
+[
+    {
+        "name": "Lidiera",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "prisonkey, axefromtheshack, lifewater, waterbottle, dart, magicoil, redstone, bluestone, yellowstone, passforvalley, keytoship"
+        ],
+        "children": [
+            {
+                "name": "Chest Behind Ladder",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Lidiera",
+                        "x": 1014,
+                        "y": 630,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest in Cave (E)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Lidiera",
+                        "x": 438,
+                        "y": 126,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "Chest in Cave (W)",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Lidiera",
+                        "x": 524,
+                        "y": 130,
+                        "size": 40,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            }
+        ]
+    }
+]

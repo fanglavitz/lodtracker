@@ -1,0 +1,832 @@
+{
+    "tabbed_maps_horizontal": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Overworld",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "Overworld"
+                    ]
+                }
+            },
+            {
+                "title": "Disc 1",
+                "content": {
+                    "type": "tabbed",
+                    "tabs": [
+                        {
+                            "title": "Seles",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Seles"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Forest",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Forest"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Hellena Prison",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Hellena Prison"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Prairie",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Prairie"
+                                ]
+                            }
+                        },
+                                    {
+                            "title": "Limestone Cave",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Limestone Cave"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Bale",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Bale"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Hoax",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Hoax"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Marshland",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Marshland"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Volcano",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Volcano"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Dragons Nest",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Dragons Nest"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Lohan",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Lohan"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Shrine of Shirley",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Shrine of Shirley"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Black Castle Kazas",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Black Castle Kazas"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "title": "Disc 2",
+                "content": {
+                    "type": "tabbed",
+                                "tabs": [
+                        {
+                            "title": "Fletz",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Fletz"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Barrens",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Barrens"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Donau",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Donau"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Valley of Corrupted Gravity",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Valley of Corrupted Gravity"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Home of Giganto",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Home of Giganto"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Phantom Ship",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Phantom Ship"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Lidiera",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Lidiera"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Underwater Cavern",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Underwater Cavern"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Fueno",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Fueno"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "title": "Disc 3",
+                "content": {
+                    "type": "tabbed",
+                                "tabs": [
+                        {
+                            "title": "Furni",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Furni"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Evergreen Forest",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Evergreen Forest"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Deningrad",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Deningrad"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Wingly Forest",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Wingly Forest"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Forbidden Land",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Forbidden Land"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Mortal Dragon Mountain",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Mortal Dragon Mountain"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Kashua Glacier",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Kashua Glacier"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Tower of Flanvel",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Tower of Flanvel"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Snowfield",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Snowfield"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Vellweb",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Vellweb"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "title": "Disc 4",
+                "content": {
+                    "type": "tabbed",
+                                "tabs": [
+                        {
+                            "title": "Death Frontier",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Death Frontier"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Ulara",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Ulara"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Rouge",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Rouge"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Aglis",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Aglis"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Zenebatos",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Zenebatos"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Mayfil",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Mayfil"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Divine Tree",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Divine Tree"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Moon That Never Sets",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Moon That Never Sets"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "title": "Characters",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "Characters"
+                    ]
+                }
+            }
+        ]
+    },
+    "tabbed_maps_vertical": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Overworld",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "Overworld"
+                    ]
+                }
+            },
+            {
+                "title": "Disc 1",
+                "content": {
+                    "type": "tabbed",
+                    "tabs": [
+                        {
+                            "title": "Seles",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Seles"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Forest",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Forest"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Hellena Prison",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Hellena Prison"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Prairie",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Prairie"
+                                ]
+                            }
+                        },
+                                    {
+                            "title": "Limestone Cave",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Limestone Cave"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Bale",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Bale"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Hoax",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Hoax"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Marshland",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Marshland"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Volcano",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Volcano"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Dragons Nest",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Dragons Nest"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Lohan",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Lohan"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Shrine of Shirley",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Shrine of Shirley"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Black Castle Kazas",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Black Castle Kazas"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "title": "Disc 2",
+                "content": {
+                    "type": "tabbed",
+                                "tabs": [
+                        {
+                            "title": "Fletz",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Fletz"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Barrens",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Barrens"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Donau",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Donau"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Valley of Corrupted Gravity",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Valley of Corrupted Gravity"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Home of Giganto",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Home of Giganto"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Phantom Ship",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Phantom Ship"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Lidiera",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Lidiera"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Underwater Cavern",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Underwater Cavern"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Fueno",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Fueno"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "title": "Disc 3",
+                "content": {
+                    "type": "tabbed",
+                                "tabs": [
+                        {
+                            "title": "Furni",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Furni"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Evergreen Forest",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Evergreen Forest"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Deningrad",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Deningrad"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Wingly Forest",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Wingly Forest"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Forbidden Land",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Forbidden Land"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Mortal Dragon Mountain",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Mortal Dragon Mountain"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Kashua Glacier",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Kashua Glacier"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Tower of Flanvel",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Tower of Flanvel"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Snowfield",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Snowfield"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Vellweb",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Vellweb"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "title": "Disc 4",
+                "content": {
+                    "type": "tabbed",
+                                "tabs": [
+                        {
+                            "title": "Death Frontier",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Death Frontier"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Ulara",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Ulara"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Rouge",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Rouge"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Aglis",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Aglis"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Zenebatos",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Zenebatos"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Mayfil",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Mayfil"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Divine Tree",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Divine Tree"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Moon That Never Sets",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Moon That Never Sets"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "title": "Characters",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "Characters"
+                    ]
+                }
+            }
+        ]
+    }
+}

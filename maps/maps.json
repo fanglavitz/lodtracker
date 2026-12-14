@@ -1,0 +1,254 @@
+[
+    {
+        "name": "Aglis",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Aglis.png"
+    },
+    {
+        "name": "Bale",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Bale.png"
+    },
+    {
+        "name": "Barrens",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Barrens.png"
+    },
+    {
+        "name": "Black Castle Kazas",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Black Castle Kazas.png"
+    },
+    {
+        "name": "Characters",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Characters.png"
+    },
+    {
+        "name": "Death Frontier",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Death Frontier.png"
+    },
+    {
+        "name": "Deningrad",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Deningrad.png"
+    },
+    {
+        "name": "Divine Tree",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Divine Tree.png"
+    },
+    {
+        "name": "Donau",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Donau.png"
+    },
+    {
+        "name": "Dragons Nest",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Dragons Nest.png"
+    },
+    {
+        "name": "Evergreen Forest",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Evergreen Forest.png"
+    },
+    {
+        "name": "Fletz",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Fletz.png"
+    },
+    {
+        "name": "Forbidden Land",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Forbidden Land.png"
+    },
+    {
+        "name": "Forest",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Forest.png"
+    },
+    {
+        "name": "Fueno",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Fueno.png"
+    },
+    {
+        "name": "Furni",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Furni.png"
+    },
+    {
+        "name": "Hellena Prison",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Hellena Prison.png"
+    },
+    {
+        "name": "Hoax",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Hoax.png"
+    },
+    {
+        "name": "Home of Giganto",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Home of Giganto.png"
+    },
+    {
+        "name": "Kashua Glacier",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Kashua Glacier.png"
+    },
+    {
+        "name": "Lidiera",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Lidiera.png"
+    },
+    {
+        "name": "Limestone Cave",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Limestone Cave.png"
+    },
+    {
+        "name": "Lohan",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Lohan.png"
+    },
+    {
+        "name": "Marshland",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Marshland.png"
+    },
+    {
+        "name": "Mayfil",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Mayfil.png"
+    },
+    {
+        "name": "Moon That Never Sets",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Moon That Never Sets.png"
+    },
+    {
+        "name": "Mortal Dragon Mountain",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Mortal Dragon Mountain.png"
+    },
+    {
+        "name": "Overworld",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Overworld.png"
+    },
+    {
+        "name": "Phantom Ship",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Phantom Ship.png"
+    },
+    {
+        "name": "Prairie",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Prairie.png"
+    },
+    {
+        "name": "Rouge",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Rouge.png"
+    },
+    {
+        "name": "Seles",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Seles.png"
+    },
+    {
+        "name": "Shrine of Shirley",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Shrine of Shirley.png"
+    },
+    {
+        "name": "Snowfield",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Snowfield.png"
+    },
+    {
+        "name": "Tower of Flanvel",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Tower of Flanvel.png"
+    },
+    {
+        "name": "Ulara",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Ulara.png"
+    },
+    {
+        "name": "Underwater Cavern",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Underwater Cavern.png"
+    },
+    {
+        "name": "Valley of Corrupted Gravity",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Valley of Corrupted Gravity.png"
+    },
+    {
+        "name": "Vellweb",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Vellweb.png"
+    },
+    {
+        "name": "Volcano",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Volcano.png"
+    },
+    {
+        "name": "Wingly Forest",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Wingly Forest.png"
+    },
+    {
+        "name": "Zenebatos",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Zenebatos.png"
+    }
+]

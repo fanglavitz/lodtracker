@@ -1,0 +1,910 @@
+[
+    {
+        "name": "meruprogressiveaddition",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "meruprogressiveaddition stage1",
+                "inherit_codes": true,
+                "img": "/images/items/meruprogressiveaddition.png",
+                "codes": "meruprogressiveaddition, meruprogressiveaddition_stage1"
+            },
+            {
+                "name": "meruprogressiveaddition stage2",
+                "inherit_codes": true,
+                "img": "/images/items/meruprogressiveaddition.png",
+                "codes": "meruprogressiveaddition_stage2"
+            },
+            {
+                "name": "meruprogressiveaddition stage3",
+                "inherit_codes": true,
+                "img": "/images/items/meruprogressiveaddition.png",
+                "codes": "meruprogressiveaddition_stage3"
+            },
+            {
+                "name": "meruprogressiveaddition stage4",
+                "inherit_codes": true,
+                "img": "/images/items/meruprogressiveaddition.png",
+                "codes": "meruprogressiveaddition_stage4"
+            },
+            {
+                "name": "meruprogressiveaddition stage5",
+                "inherit_codes": true,
+                "img": "/images/items/meruprogressiveaddition.png",
+                "codes": "meruprogressiveaddition_stage5"
+            }
+        ]
+    },
+    {
+        "name": "kongolprogressiveaddition",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "kongolprogressiveaddition stage1",
+                "inherit_codes": true,
+                "img": "/images/items/kongolprogressiveaddition.png",
+                "codes": "kongolprogressiveaddition, kongolprogressiveaddition_stage1"
+            },
+            {
+                "name": "kongolprogressiveaddition stage2",
+                "inherit_codes": true,
+                "img": "/images/items/kongolprogressiveaddition.png",
+                "codes": "kongolprogressiveaddition_stage2"
+            },
+            {
+                "name": "kongolprogressiveaddition stage3",
+                "inherit_codes": true,
+                "img": "/images/items/kongolprogressiveaddition.png",
+                "codes": "kongolprogressiveaddition_stage3"
+            }
+        ]
+    },
+    {
+        "name": "hascheldoublepunch",
+        "type": "toggle",
+        "img": "images/items/hascheldoublepunch.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "hascheldoublepunch"
+    },
+    {
+        "name": "albertgustofwinddance",
+        "type": "toggle",
+        "img": "images/items/albertgustofwinddance.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "albertgustofwinddance"
+    },
+    {
+        "name": "rose",
+        "type": "toggle",
+        "img": "images/items/rose.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rose"
+    },
+    {
+        "name": "kongol",
+        "type": "toggle",
+        "img": "images/items/kongol.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "kongol"
+    },
+    {
+        "name": "kongolbonecrush",
+        "type": "toggle",
+        "img": "images/items/kongolbonecrush.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "kongolbonecrush"
+    },
+    {
+        "name": "lifewater",
+        "type": "toggle",
+        "img": "images/items/lifewater.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lifewater"
+    },
+    {
+        "name": "dartdoubleslash",
+        "type": "toggle",
+        "img": "images/items/dartdoubleslash.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dartdoubleslash"
+    },
+    {
+        "name": "rosedemonsdance",
+        "type": "toggle",
+        "img": "images/items/rosedemonsdance.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rosedemonsdance"
+    },
+    {
+        "name": "lavitz",
+        "type": "toggle",
+        "img": "images/items/lavitz.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lavitz"
+    },
+    {
+        "name": "magicoil",
+        "type": "toggle",
+        "img": "images/items/magicoil.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "magicoil"
+    },
+    {
+        "name": "haschelsummon4gods",
+        "type": "toggle",
+        "img": "images/items/haschelsummon4gods.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "haschelsummon4gods"
+    },
+    {
+        "name": "albertflowerstorm",
+        "type": "toggle",
+        "img": "images/items/albertflowerstorm.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "albertflowerstorm"
+    },
+    {
+        "name": "kongolpursuit",
+        "type": "toggle",
+        "img": "images/items/kongolpursuit.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "kongolpursuit"
+    },
+    {
+        "name": "vanishingstone",
+        "type": "toggle",
+        "img": "images/items/vanishingstone.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vanishingstone"
+    },
+    {
+        "name": "darkdragoonspirit",
+        "type": "toggle",
+        "img": "images/items/darkdragoonspirit.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "darkdragoonspirit"
+    },
+    {
+        "name": "moongem",
+        "type": "toggle",
+        "img": "images/items/moongem.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "moongem"
+    },
+    {
+        "name": "jadedragoonspirit",
+        "type": "toggle",
+        "img": "images/items/jadedragoonspirit.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "jadedragoonspirit"
+    },
+    {
+        "name": "merucoolboogie",
+        "type": "toggle",
+        "img": "images/items/merucoolboogie.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "merucoolboogie"
+    },
+    {
+        "name": "goodspirits",
+        "type": "toggle",
+        "img": "images/items/goodspirits.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "goodspirits"
+    },
+    {
+        "name": "haschel",
+        "type": "toggle",
+        "img": "images/items/haschel.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "haschel"
+    },
+    {
+        "name": "lavitzspinningcane",
+        "type": "toggle",
+        "img": "images/items/lavitzspinningcane.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lavitzspinningcane"
+    },
+    {
+        "name": "albertharpoon",
+        "type": "toggle",
+        "img": "images/items/albertharpoon.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "albertharpoon"
+    },
+    {
+        "name": "bluestone",
+        "type": "toggle",
+        "img": "images/items/bluestone.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bluestone"
+    },
+    {
+        "name": "lawmakinglicense",
+        "type": "toggle",
+        "img": "images/items/lawmakinglicense.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lawmakinglicense"
+    },
+    {
+        "name": "lloyd",
+        "type": "toggle",
+        "img": "images/items/lloyd.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lloyd"
+    },
+    {
+        "name": "dartmoonstrike",
+        "type": "toggle",
+        "img": "images/items/dartmoonstrike.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dartmoonstrike"
+    },
+    {
+        "name": "albertspinningcane",
+        "type": "toggle",
+        "img": "images/items/albertspinningcane.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "albertspinningcane"
+    },
+    {
+        "name": "rosehardblade",
+        "type": "toggle",
+        "img": "images/items/rosehardblade.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rosehardblade"
+    },
+    {
+        "name": "passforvalley",
+        "type": "toggle",
+        "img": "images/items/passforvalley.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "passforvalley"
+    },
+    {
+        "name": "violetdragoonspirit",
+        "type": "toggle",
+        "img": "images/items/violetdragoonspirit.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "violetdragoonspirit"
+    },
+    {
+        "name": "meruhammerspin",
+        "type": "toggle",
+        "img": "images/items/meruhammerspin.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "meruhammerspin"
+    },
+    {
+        "name": "redstone",
+        "type": "toggle",
+        "img": "images/items/redstone.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "redstone"
+    },
+    {
+        "name": "albert",
+        "type": "toggle",
+        "img": "images/items/albert.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "albert"
+    },
+    {
+        "name": "boatlicense",
+        "type": "toggle",
+        "img": "images/items/boatlicense.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "boatlicense"
+    },
+    {
+        "name": "haschelferryofstyx",
+        "type": "toggle",
+        "img": "images/items/haschelferryofstyx.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "haschelferryofstyx"
+    },
+    {
+        "name": "dartblazingdynamo",
+        "type": "toggle",
+        "img": "images/items/dartblazingdynamo.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dartblazingdynamo"
+    },
+    {
+        "name": "moonmirror",
+        "type": "toggle",
+        "img": "images/items/moonmirror.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "moonmirror"
+    },
+    {
+        "name": "dragonblocker",
+        "type": "toggle",
+        "img": "images/items/dragonblocker.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dragonblocker"
+    },
+    {
+        "name": "rosemoreandmore",
+        "type": "toggle",
+        "img": "images/items/rosemoreandmore.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rosemoreandmore"
+    },
+    {
+        "name": "lavitzprogressiveaddition",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "lavitzprogressiveaddition stage1",
+                "inherit_codes": true,
+                "img": "/images/items/lavitzprogressiveaddition.png",
+                "codes": "lavitzprogressiveaddition, lavitzprogressiveaddition_stage1"
+            },
+            {
+                "name": "lavitzprogressiveaddition stage2",
+                "inherit_codes": true,
+                "img": "/images/items/lavitzprogressiveaddition.png",
+                "codes": "lavitzprogressiveaddition_stage2"
+            },
+            {
+                "name": "lavitzprogressiveaddition stage3",
+                "inherit_codes": true,
+                "img": "/images/items/lavitzprogressiveaddition.png",
+                "codes": "lavitzprogressiveaddition_stage3"
+            },
+            {
+                "name": "lavitzprogressiveaddition stage4",
+                "inherit_codes": true,
+                "img": "/images/items/lavitzprogressiveaddition.png",
+                "codes": "lavitzprogressiveaddition_stage4"
+            },
+            {
+                "name": "lavitzprogressiveaddition stage5",
+                "inherit_codes": true,
+                "img": "/images/items/lavitzprogressiveaddition.png",
+                "codes": "lavitzprogressiveaddition_stage5"
+            }
+        ]
+    },
+    {
+        "name": "bluedragoonspirit",
+        "type": "toggle",
+        "img": "images/items/bluedragoonspirit.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bluedragoonspirit"
+    },
+    {
+        "name": "roseprogressiveaddition",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "roseprogressiveaddition stage1",
+                "inherit_codes": true,
+                "img": "/images/items/roseprogressiveaddition.png",
+                "codes": "roseprogressiveaddition, roseprogressiveaddition_stage1"
+            },
+            {
+                "name": "roseprogressiveaddition stage2",
+                "inherit_codes": true,
+                "img": "/images/items/roseprogressiveaddition.png",
+                "codes": "roseprogressiveaddition_stage2"
+            },
+            {
+                "name": "roseprogressiveaddition stage3",
+                "inherit_codes": true,
+                "img": "/images/items/roseprogressiveaddition.png",
+                "codes": "roseprogressiveaddition_stage3"
+            },
+            {
+                "name": "roseprogressiveaddition stage4",
+                "inherit_codes": true,
+                "img": "/images/items/roseprogressiveaddition.png",
+                "codes": "roseprogressiveaddition_stage4"
+            }
+        ]
+    },
+    {
+        "name": "waterbottle",
+        "type": "toggle",
+        "img": "images/items/waterbottle.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "waterbottle"
+    },
+    {
+        "name": "dartcrushdance",
+        "type": "toggle",
+        "img": "images/items/dartcrushdance.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dartcrushdance"
+    },
+    {
+        "name": "dartvolcano",
+        "type": "toggle",
+        "img": "images/items/dartvolcano.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dartvolcano"
+    },
+    {
+        "name": "yellowstone",
+        "type": "toggle",
+        "img": "images/items/yellowstone.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "yellowstone"
+    },
+    {
+        "name": "rosewhipsmack",
+        "type": "toggle",
+        "img": "images/items/rosewhipsmack.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rosewhipsmack"
+    },
+    {
+        "name": "haschelprogressiveaddition",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "haschelprogressiveaddition stage1",
+                "inherit_codes": true,
+                "img": "/images/items/haschelprogressiveaddition.png",
+                "codes": "haschelprogressiveaddition, haschelprogressiveaddition_stage1"
+            },
+            {
+                "name": "haschelprogressiveaddition stage2",
+                "inherit_codes": true,
+                "img": "/images/items/haschelprogressiveaddition.png",
+                "codes": "haschelprogressiveaddition_stage2"
+            },
+            {
+                "name": "haschelprogressiveaddition stage3",
+                "inherit_codes": true,
+                "img": "/images/items/haschelprogressiveaddition.png",
+                "codes": "haschelprogressiveaddition_stage3"
+            },
+            {
+                "name": "haschelprogressiveaddition stage4",
+                "inherit_codes": true,
+                "img": "/images/items/haschelprogressiveaddition.png",
+                "codes": "haschelprogressiveaddition_stage4"
+            },
+            {
+                "name": "haschelprogressiveaddition stage5",
+                "inherit_codes": true,
+                "img": "/images/items/haschelprogressiveaddition.png",
+                "codes": "haschelprogressiveaddition_stage5"
+            },
+            {
+                "name": "haschelprogressiveaddition stage6",
+                "inherit_codes": true,
+                "img": "/images/items/haschelprogressiveaddition.png",
+                "codes": "haschelprogressiveaddition_stage6"
+            }
+        ]
+    },
+    {
+        "name": "dartburningrush",
+        "type": "toggle",
+        "img": "images/items/dartburningrush.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dartburningrush"
+    },
+    {
+        "name": "lavitzgustofwinddance",
+        "type": "toggle",
+        "img": "images/items/lavitzgustofwinddance.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lavitzgustofwinddance"
+    },
+    {
+        "name": "merudoublesmack",
+        "type": "toggle",
+        "img": "images/items/merudoublesmack.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "merudoublesmack"
+    },
+    {
+        "name": "albertprogressiveaddition",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "albertprogressiveaddition stage1",
+                "inherit_codes": true,
+                "img": "/images/items/albertprogressiveaddition.png",
+                "codes": "albertprogressiveaddition, albertprogressiveaddition_stage1"
+            },
+            {
+                "name": "albertprogressiveaddition stage2",
+                "inherit_codes": true,
+                "img": "/images/items/albertprogressiveaddition.png",
+                "codes": "albertprogressiveaddition_stage2"
+            },
+            {
+                "name": "albertprogressiveaddition stage3",
+                "inherit_codes": true,
+                "img": "/images/items/albertprogressiveaddition.png",
+                "codes": "albertprogressiveaddition_stage3"
+            },
+            {
+                "name": "albertprogressiveaddition stage4",
+                "inherit_codes": true,
+                "img": "/images/items/albertprogressiveaddition.png",
+                "codes": "albertprogressiveaddition_stage4"
+            },
+            {
+                "name": "albertprogressiveaddition stage5",
+                "inherit_codes": true,
+                "img": "/images/items/albertprogressiveaddition.png",
+                "codes": "albertprogressiveaddition_stage5"
+            }
+        ]
+    },
+    {
+        "name": "prisonkey",
+        "type": "toggle",
+        "img": "images/items/prisonkey.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "prisonkey"
+    },
+    {
+        "name": "haschel5-ringshattering",
+        "type": "toggle",
+        "img": "images/items/haschel5-ringshattering.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "haschel5-ringshattering"
+    },
+    {
+        "name": "lavitzrodtyphoon",
+        "type": "toggle",
+        "img": "images/items/lavitzrodtyphoon.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lavitzrodtyphoon"
+    },
+    {
+        "name": "lavitzspicture",
+        "type": "toggle",
+        "img": "images/items/lavitzspicture.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lavitzspicture"
+    },
+    {
+        "name": "moondagger",
+        "type": "toggle",
+        "img": "images/items/moondagger.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "moondagger"
+    },
+    {
+        "name": "lavitzflowerstorm",
+        "type": "toggle",
+        "img": "images/items/lavitzflowerstorm.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lavitzflowerstorm"
+    },
+    {
+        "name": "silverdragoonspirit",
+        "type": "toggle",
+        "img": "images/items/silverdragoonspirit.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "silverdragoonspirit"
+    },
+    {
+        "name": "golddragoonspirit",
+        "type": "toggle",
+        "img": "images/items/golddragoonspirit.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "golddragoonspirit"
+    },
+    {
+        "name": "dartprogressivespirit",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "dartprogressivespirit stage1",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressivespirit.png",
+                "codes": "dartprogressivespirit, dartprogressivespirit_stage1"
+            },
+            {
+                "name": "dartprogressivespirit stage2",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressivespirit.png",
+                "codes": "dartprogressivespirit_stage2"
+            },
+            {
+                "name": "dartprogressivespirit stage3",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressivespirit.png",
+                "codes": "dartprogressivespirit_stage3"
+            }
+        ]
+    },
+    {
+        "name": "miranda",
+        "type": "toggle",
+        "img": "images/items/miranda.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "miranda"
+    },
+    {
+        "name": "dartprogressiveaddition",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "dartprogressiveaddition stage1",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressiveaddition.png",
+                "codes": "dartprogressiveaddition, dartprogressiveaddition_stage1"
+            },
+            {
+                "name": "dartprogressiveaddition stage2",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressiveaddition.png",
+                "codes": "dartprogressiveaddition_stage2"
+            },
+            {
+                "name": "dartprogressiveaddition stage3",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressiveaddition.png",
+                "codes": "dartprogressiveaddition_stage3"
+            },
+            {
+                "name": "dartprogressiveaddition stage4",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressiveaddition.png",
+                "codes": "dartprogressiveaddition_stage4"
+            },
+            {
+                "name": "dartprogressiveaddition stage5",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressiveaddition.png",
+                "codes": "dartprogressiveaddition_stage5"
+            },
+            {
+                "name": "dartprogressiveaddition stage6",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressiveaddition.png",
+                "codes": "dartprogressiveaddition_stage6"
+            },
+            {
+                "name": "dartprogressiveaddition stage7",
+                "inherit_codes": true,
+                "img": "/images/items/dartprogressiveaddition.png",
+                "codes": "dartprogressiveaddition_stage7"
+            }
+        ]
+    },
+    {
+        "name": "haschelhexhammer",
+        "type": "toggle",
+        "img": "images/items/haschelhexhammer.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "haschelhexhammer"
+    },
+    {
+        "name": "lawlaunchinglicense",
+        "type": "toggle",
+        "img": "images/items/lawlaunchinglicense.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lawlaunchinglicense"
+    },
+    {
+        "name": "lavitzharpoon",
+        "type": "toggle",
+        "img": "images/items/lavitzharpoon.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lavitzharpoon"
+    },
+    {
+        "name": "keytoship",
+        "type": "toggle",
+        "img": "images/items/keytoship.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "keytoship"
+    },
+    {
+        "name": "kongolinferno",
+        "type": "toggle",
+        "img": "images/items/kongolinferno.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "kongolinferno"
+    },
+    {
+        "name": "letterfromlynn",
+        "type": "toggle",
+        "img": "images/items/letterfromlynn.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "letterfromlynn"
+    },
+    {
+        "name": "merucatscradle",
+        "type": "toggle",
+        "img": "images/items/merucatscradle.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "merucatscradle"
+    },
+    {
+        "name": "dart",
+        "type": "toggle",
+        "img": "images/items/dart.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dart"
+    },
+    {
+        "name": "dartmadnesshero",
+        "type": "toggle",
+        "img": "images/items/dartmadnesshero.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dartmadnesshero"
+    },
+    {
+        "name": "chaosdivinedragoonspirit",
+        "type": "toggle",
+        "img": "images/items/chaosdivinedragoonspirit.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "chaosdivinedragoonspirit"
+    },
+    {
+        "name": "albertrodtyphoon",
+        "type": "toggle",
+        "img": "images/items/albertrodtyphoon.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "albertrodtyphoon"
+    },
+    {
+        "name": "meru",
+        "type": "toggle",
+        "img": "images/items/meru.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "meru"
+    },
+    {
+        "name": "meruperkystep",
+        "type": "toggle",
+        "img": "images/items/meruperkystep.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "meruperkystep"
+    },
+    {
+        "name": "katesbouquet",
+        "type": "toggle",
+        "img": "images/items/katesbouquet.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "katesbouquet"
+    },
+    {
+        "name": "haschelomni-sweep",
+        "type": "toggle",
+        "img": "images/items/haschelomni-sweep.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "haschelomni-sweep"
+    },
+    {
+        "name": "shana",
+        "type": "toggle",
+        "img": "images/items/shana.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "shana"
+    },
+    {
+        "name": "axefromtheshack",
+        "type": "toggle",
+        "img": "images/items/axefromtheshack.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "axefromtheshack"
+    },
+    {
+        "name": "update",
+        "type": "toggle",
+        "img": "images/items/update.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "update"
+    }
+]
