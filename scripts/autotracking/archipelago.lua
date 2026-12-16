@@ -1,6 +1,6 @@
 require("scripts.autotracking.item_mapping")
 require("scripts.autotracking.location_mapping")
-
+require("scripts.autotracking.settings_mapping")
 CUR_INDEX = -1
 --SLOT_DATA = nil
 
@@ -235,7 +235,7 @@ function OnClear(slot_data)
 
     ScriptHost:RemoveWatchForCode("StateChanged")
     ScriptHost:RemoveOnLocationSectionHandler("location_section_change_handler")
-    --SLOT_DATA = slot_data
+    SLOT_DATA = slot_data
     CUR_INDEX = -1
     -- reset locations
     for location_ID, location_array in pairs(LOCATION_MAPPING) do
@@ -276,6 +276,57 @@ function OnClear(slot_data)
             end
         end
     end
+    	for k, v in pairs(SETTINGS_MAPPING) do
+
+		local value = SLOT_DATA[k]
+
+		print("-----------------------------------------------------------")
+		print(k, value)
+		print("-----------------------------------------------------------")
+
+		if k == "default_shop_slots" then
+            Tracker:FindObjectForCode('@Bale/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Bale/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Lohan/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Lohan/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Black Castle Kazas/Town Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Black Castle Kazas/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Fletz/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Fletz/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Donau/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Donau/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Fueno/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Fueno/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Furni/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Furni/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Deningrad/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Deningrad/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Wingly Forest/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Wingly Forest/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Vellweb/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Vellweb/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Ulara/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Ulara/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Rouge/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Rouge/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Moon That Never Sets/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Moon That Never Sets/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Kashua Glacier/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Kashua Glacier/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Fletz/Accessory Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Black Castle Kazas/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Zenebatos/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Zenebatos/Item Shop/1').AvailableChestCount = value
+		elseif k == "missable_shop_slots" then
+            Tracker:FindObjectForCode('@Phantom Ship/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Phantom Ship/Equipment Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Hellena Prison/01 Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Forest/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Volcano/Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Hellena Prison/02 Item Shop/1').AvailableChestCount = value
+            Tracker:FindObjectForCode('@Black Castle Kazas/Castle Shop/1').AvailableChestCount = value
+		end
+	end
     ResetRecentItemFeed()
     PLAYER_ID = Archipelago.PlayerNumber or -1
     TEAM_NUMBER = Archipelago.TeamNumber or 0
@@ -536,8 +587,10 @@ function BuildTimeObj(year, month, day, hour, minute, second)
         }
     )
 end
+
 -------------------
 
+Archipelago:AddClearHandler("clear handler", OnClear)
 
 --doc
 --hint layout
