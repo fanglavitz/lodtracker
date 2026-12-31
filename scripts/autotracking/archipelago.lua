@@ -325,6 +325,8 @@ function OnClear(slot_data)
             Tracker:FindObjectForCode('@Volcano/Item Shop/1').AvailableChestCount = value
             Tracker:FindObjectForCode('@Hellena Prison/02 Item Shop/1').AvailableChestCount = value
             Tracker:FindObjectForCode('@Black Castle Kazas/Castle Shop/1').AvailableChestCount = value
+        elseif k == "lod_completion_condition" then
+            Tracker:FindObjectForCode('goal').CurrentStage = tonumber(value)
 		end
 	end
     ResetRecentItemFeed()
@@ -586,6 +588,16 @@ function BuildTimeObj(year, month, day, hour, minute, second)
             sec = second or 0
         }
     )
+end
+
+function onBounce(json)
+    print(string.format("called onBounce: %s", dump(json)))
+--    local data = json["data"]
+--    if data then
+--        if data["type"] == "MapUpdate" then
+--            updateMap(data["areaId"],data["mapId"])
+--        end
+--    end
 end
 
 -------------------
