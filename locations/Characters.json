@@ -46,7 +46,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -54,7 +54,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -98,7 +98,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -106,7 +106,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -150,7 +150,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -158,7 +158,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -202,7 +202,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -210,7 +210,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -254,7 +254,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -262,7 +262,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -306,7 +306,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -314,7 +314,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -358,7 +358,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -366,7 +366,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -392,26 +392,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -455,7 +463,7 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc3"],
                         "item_count": 1
                     },
                     {
@@ -463,14 +471,14 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc3"],
                         "item_count": 1
                     },
                     {
                         "name": "Blazing Dynamo Unlock",
                         "access_rules": [
-                            "dartdoubleslash,dartvolcano,dartcrushdance,dartmadnesshero,dartmoonstrike",
-                            "dartprogressiveaddition_stage6"
+                            "dartdoubleslash,dartvolcano,dartcrushdance,dartmadnesshero,dartmoonstrike, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]",
+                            "dartprogressiveaddition_stage6, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1
@@ -525,7 +533,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -533,7 +541,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -577,7 +585,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -585,7 +593,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -629,7 +637,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -637,7 +645,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -681,7 +689,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -689,7 +697,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -733,7 +741,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -741,7 +749,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -767,26 +775,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -830,8 +846,8 @@
                     {
                         "name": "Flower Storm Unlock",
                         "access_rules": [
-                            "lavitzharpoon,lavitzspinningcane,lavitzrodtyphoon,lavitzgustofwinddance",
-                            "lavitzprogressiveaddition_stage4"
+                            "lavitzharpoon,lavitzspinningcane,lavitzrodtyphoon,lavitzgustofwinddance, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]",
+                            "lavitzprogressiveaddition_stage4, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1
@@ -886,7 +902,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -894,7 +910,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -938,7 +954,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -946,7 +962,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -990,7 +1006,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -998,7 +1014,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1042,7 +1058,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1050,7 +1066,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1076,26 +1092,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1125,14 +1149,14 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc2"],
                         "item_count": 1
                     },
                     {
                         "name": "Demons Dance Unlock",
                         "access_rules": [
-                            "rosewhipsmack,rosemoreandmore,rosehardblade",
-                            "roseprogressiveaddition_stage3"
+                            "rosewhipsmack,rosemoreandmore,rosehardblade, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]",
+                            "roseprogressiveaddition_stage3, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1
@@ -1187,7 +1211,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1195,7 +1219,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1239,7 +1263,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1247,7 +1271,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1291,7 +1315,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1299,7 +1323,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1343,7 +1367,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1351,7 +1375,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1395,7 +1419,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1403,7 +1427,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1447,7 +1471,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1455,7 +1479,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1481,26 +1505,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1530,7 +1562,7 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc2"],
                         "item_count": 1
                     },
                     {
@@ -1538,7 +1570,7 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc3"],
                         "item_count": 1
                     },
                     {
@@ -1546,14 +1578,14 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc3"],
                         "item_count": 1
                     },
                     {
                         "name": "Omni-Sweep Unlock",
                         "access_rules": [
-                            "hascheldoublepunch,haschelferryofstyx,haschelsummon4gods,haschel5-ringshattering,haschelhexhammer",
-                            "haschelprogressiveaddition_stage5"
+                            "hascheldoublepunch,haschelferryofstyx,haschelsummon4gods,haschel5-ringshattering,haschelhexhammer, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]",
+                            "haschelprogressiveaddition_stage5, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1
@@ -1608,7 +1640,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1616,7 +1648,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1660,7 +1692,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1668,7 +1700,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1712,7 +1744,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1720,7 +1752,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1764,7 +1796,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1772,7 +1804,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1816,7 +1848,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1824,7 +1856,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1850,26 +1882,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -1913,8 +1953,8 @@
                     {
                         "name": "Flower Storm Unlock",
                         "access_rules": [
-                            "albertharpoon,albertspinningcane,albertrodtyphoon,albertgustofwinddance",
-                            "albertprogressiveaddition_stage4"
+                            "albertharpoon,albertspinningcane,albertrodtyphoon,albertgustofwinddance, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]",
+                            "albertprogressiveaddition_stage4, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1
@@ -1969,7 +2009,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -1977,7 +2017,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2021,7 +2061,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -2029,7 +2069,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2073,7 +2113,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -2081,7 +2121,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2125,7 +2165,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -2133,7 +2173,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2177,7 +2217,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -2185,7 +2225,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2211,26 +2251,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2252,7 +2300,7 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc2"],
                         "item_count": 1
                     },
                     {
@@ -2260,7 +2308,7 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc3"],
                         "item_count": 1
                     },
                     {
@@ -2268,14 +2316,14 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc3"],
                         "item_count": 1
                     },
                     {
                         "name": "Perky Step Unlock",
                         "access_rules": [
-                            "merudoublesmack,meruhammerspin,merucoolboogie,merucatscradle",
-                            "meruprogressiveaddition_stage4"
+                            "merudoublesmack,meruhammerspin,merucoolboogie,merucatscradle, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]",
+                            "meruprogressiveaddition_stage4, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1
@@ -2330,7 +2378,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -2338,7 +2386,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2382,7 +2430,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -2390,7 +2438,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2434,7 +2482,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
@@ -2442,7 +2490,7 @@
                                 "access_rules": [
                                     "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                                 ],
-                                "visibility_rules": [],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2468,26 +2516,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2509,16 +2565,16 @@
                         "access_rules": [
                             "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc3"],
                         "item_count": 1
                     },
                     {
                         "name": "Bone Crush Unlock",
                         "access_rules": [
-                            "kongolpursuit,kongolinferno",
-                            "kongolprogressiveaddition_stage2"
+                            "kongolpursuit,kongolinferno, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]",
+                            "kongolprogressiveaddition_stage2, [prisonkey], [axefromtheshack], [lifewater], [waterbottle], [dart], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
                         ],
-                        "visibility_rules": [],
+                        "visibility_rules": ["disc3"],
                         "item_count": 1
                     }
                 ],
@@ -2553,26 +2609,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2609,26 +2673,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
@@ -2665,26 +2737,34 @@
                         "sections": [
                             {
                                 "name": "Level 2 Unlock",
-                                "access_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle]"
+                                ],
                                 "visibility_rules": [],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 3 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley]"
+                                ],
+                                "visibility_rules": ["disc2"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 4 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             },
                             {
                                 "name": "Level 5 Unlock",
-                                "access_rules": [],
-                                "visibility_rules": [],
+                                "access_rules": [
+                                    "[prisonkey], [axefromtheshack], [lifewater], [waterbottle], [magicoil], [redstone], [bluestone], [yellowstone], [passforvalley], [keytoship], [boatlicense]"
+                                ],
+                                "visibility_rules": ["disc3"],
                                 "item_count": 1
                             }
                         ],
