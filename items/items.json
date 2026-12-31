@@ -906,5 +906,34 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "update"
+    },
+    {
+        "name": "Goal",
+        "codes": "goal",
+        "type": "progressive",
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "stages": [
+            {
+                "img": "images/items/disc1.png",
+                "codes": "disc1",
+                "inherit_codes": true
+            },
+            {
+                "img": "images/items/disc2.png",
+                "codes": "disc2",
+                "inherit_codes": true
+            },
+            {
+                "img": "images/items/disc3.png",
+                "codes": "disc3",
+                "inherit_codes": true
+            },
+            {
+                "img": "images/items/disc4.png",
+                "codes": "disc4",
+                "inherit_codes": true
+            }
+        ]
     }
 ]
